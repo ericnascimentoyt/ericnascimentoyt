@@ -23,6 +23,17 @@ ask_me:    E-commerce, VTEX, solution architecture
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,graphql,git,github,vscode&theme=dark" alt="Tech stack" />
 </a>
 
+### Tools
+
+<img src="https://img.shields.io/badge/VTEX-F71963?style=flat-square&logo=vtex&logoColor=white" alt="VTEX" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence" />
+<img src="https://img.shields.io/badge/Miro-050038?style=flat-square&logo=miro&logoColor=FFD02F" alt="Miro" />
+<img src="https://img.shields.io/badge/Lucid-282C33?style=flat-square&logo=lucid&logoColor=white" alt="Lucid" />
+
 ### Activity
 
 <p align="left">
