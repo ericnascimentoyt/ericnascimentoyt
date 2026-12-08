@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="Eric Nascimento — Merry Christmas and Happy 2027">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1622"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="840" height="190" rx="14"/></clipPath>
+    <style>
+      .t { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .flake { fill: #ffffff; }
+      .bulb { animation: blink 2.4s ease-in-out infinite; }
+      .b2 { animation-delay: .6s; } .b3 { animation-delay: 1.2s; } .b4 { animation-delay: 1.8s; }
+      @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: .25 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="840" height="190" fill="url(#bg)"/>
+
+    <!-- fio de luzes -->
+    <path d="M0 10 Q 105 40 210 12 T 420 12 T 630 12 T 840 10" fill="none" stroke="#30363d" stroke-width="1.5"/>
+    <g>
+      <circle class="bulb" cx="52" cy="22" r="4.5" fill="#e5484d"/>
+      <circle class="bulb b2" cx="105" cy="26" r="4.5" fill="#2ea043"/>
+      <circle class="bulb b3" cx="158" cy="21" r="4.5" fill="#f2c94c"/>
+      <circle class="bulb b4" cx="262" cy="21" r="4.5" fill="#e5484d"/>
+      <circle class="bulb" cx="315" cy="26" r="4.5" fill="#2ea043"/>
+      <circle class="bulb b2" cx="368" cy="21" r="4.5" fill="#f2c94c"/>
+      <circle class="bulb b3" cx="472" cy="21" r="4.5" fill="#e5484d"/>
+      <circle class="bulb b4" cx="525" cy="26" r="4.5" fill="#2ea043"/>
+      <circle class="bulb" cx="578" cy="21" r="4.5" fill="#f2c94c"/>
+      <circle class="bulb b2" cx="682" cy="21" r="4.5" fill="#e5484d"/>
+      <circle class="bulb b3" cx="735" cy="26" r="4.5" fill="#2ea043"/>
+      <circle class="bulb b4" cx="788" cy="21" r="4.5" fill="#f2c94c"/>
+    </g>
+
+    <!-- neve -->
+    <g opacity=".8">
+      <circle class="flake" cx="40" r="1.6"><animate attributeName="cy" from="-10" to="200" dur="9s" begin="0s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="120" r="2.2"><animate attributeName="cy" from="-10" to="200" dur="12s" begin="-4s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="190" r="1.2"><animate attributeName="cy" from="-10" to="200" dur="8s" begin="-2s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="270" r="1.8"><animate attributeName="cy" from="-10" to="200" dur="11s" begin="-7s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="350" r="1.4"><animate attributeName="cy" from="-10" to="200" dur="10s" begin="-1s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="430" r="2.0"><animate attributeName="cy" from="-10" to="200" dur="13s" begin="-9s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="500" r="1.3"><animate attributeName="cy" from="-10" to="200" dur="9s" begin="-5s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="580" r="1.9"><animate attributeName="cy" from="-10" to="200" dur="12s" begin="-3s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="650" r="1.5"><animate attributeName="cy" from="-10" to="200" dur="10s" begin="-6s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="720" r="2.1"><animate attributeName="cy" from="-10" to="200" dur="14s" begin="-8s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="790" r="1.2"><animate attributeName="cy" from="-10" to="200" dur="8s" begin="-4s" repeatCount="indefinite"/></circle>
+      <circle class="flake" cx="820" r="1.7"><animate attributeName="cy" from="-10" to="200" dur="11s" begin="-2s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- texto -->
+    <text class="t" x="48" y="98" fill="#e6edf3" font-size="34" font-weight="600">Hi, I'm Eric Nascimento</text>
+    <text class="t" x="48" y="130" fill="#8b949e" font-size="16">Solutions Architect · VTEX IO Certified · Cadastra</text>
+    <text class="t" x="48" y="164" font-size="14" font-weight="600" letter-spacing="1.5">
+      <tspan fill="#e5484d">MERRY CHRISTMAS</tspan><tspan fill="#484f58" dx="12">·</tspan><tspan fill="#2ea043" dx="12">HAPPY 2027</tspan>
+    </text>
+
+    <!-- arvore minimalista -->
+    <g transform="translate(720 70)">
+      <polygon points="40,0 72,52 8,52" fill="#1f6f3b"/>
+      <polygon points="40,22 80,86 0,86" fill="#2ea043"/>
+      <rect x="34" y="86" width="12" height="14" fill="#6e4b2a"/>
+      <polygon points="40,-12 43,-4 51,-4 45,1 47,9 40,4 33,9 35,1 29,-4 37,-4" fill="#f2c94c"/>
+      <circle class="bulb" cx="30" cy="46" r="3" fill="#e5484d"/>
+      <circle class="bulb b2" cx="52" cy="62" r="3" fill="#f2c94c"/>
+      <circle class="bulb b3" cx="24" cy="74" r="3" fill="#ffffff"/>
+      <circle class="bulb b4" cx="58" cy="80" r="3" fill="#e5484d"/>
+    </g>
+  </g>
+</svg>
