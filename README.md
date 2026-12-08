@@ -39,7 +39,7 @@ ask_me:    E-commerce, VTEX, solution architecture
 ### Connect
 
 <a href="https://linkedin.com/in/ericnascimentoyt/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://instagram.com/ericnascimentoyt"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://instagram.com/ericnascimento.29"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <br>
 
