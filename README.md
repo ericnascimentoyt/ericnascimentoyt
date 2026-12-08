@@ -1,11 +1,9 @@
-<!-- Header -->
-<h2 align="left">Hi <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="26px">, I'm Eric Nascimento</h2>
+<!-- Header (edição de fim de ano) -->
+<img src="./profile/christmas-banner.svg" alt="Eric Nascimento — Merry Christmas and Happy 2027" width="100%" />
 
 <a href="https://github.com/ericnascimentoyt">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=30A3DC&vCenter=true&width=520&height=30&lines=Solutions+Architect+%7C+VTEX+IO+Certified;E-commerce+%C2%B7+Architecture+%C2%B7+Education;Building+scalable+commerce+experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=E5484D&vCenter=true&width=560&height=30&lines=Merry+Christmas+%26+Happy+2027!;Solutions+Architect+%7C+VTEX+IO+Certified;Building+scalable+commerce+experiences" alt="Typing SVG" />
 </a>
-
-<br>
 
 Solutions Architect at **[Cadastra](https://cadastra.com/pt-br/cp/commerce)**, focused on VTEX commerce:
 solution design, integrations and technical guidance for retail and B2B brands.
@@ -55,5 +53,7 @@ ask_me:    E-commerce, VTEX, solution architecture
 <a href="https://instagram.com/ericnascimento.29"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <br>
+
+<sub>🎄 Boas festas e um 2027 cheio de deploys tranquilos!</sub>
 
 <sub><i>"I'm a great believer in luck, and I find the harder I work, the more I have of it."</i></sub>
